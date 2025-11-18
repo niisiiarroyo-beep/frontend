@@ -1,0 +1,39 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 20px;
+}
+
+form, table {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+input, button {
+  margin: 5px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+/* src/App.css */
+body { font-family: Arial, sans-serif; background: #f5f7fb; padding: 12px; }
+input { padding:6px; margin:6px; }
+button { padding:6px 10px; margin:6px; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px;}
+th, td { text-align:left; padding:8px; border-bottom:1px solid #ddd;}
+form { background: #fff; padding:12px; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.06);}
